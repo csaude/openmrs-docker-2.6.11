@@ -40,7 +40,7 @@ Project can be used to either run an 2.6.11 instance or upgrade an 2.3.x instanc
 Follow the container logs using
 
 ```
-docker logs --follow openmrs-eip-sender
+docker logs --follow dbsync-remote
 ```
 
 ## SIS-RME to OpenMRS Synchronization Activation
