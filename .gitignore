@@ -25,6 +25,12 @@ database/logs/
 # Editors
 .vscode/*
 
+# Exclude AI information
+.idea
+.planning
+errata
+
+
 
 
 
