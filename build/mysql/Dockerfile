@@ -1,4 +1,4 @@
-FROM mysql:8.4.2
+FROM mysql:8.4.13
 COPY run.sh /run.sh
 COPY openmrs_indexes.sql /openmrs_indexes.sql
 EXPOSE 3306

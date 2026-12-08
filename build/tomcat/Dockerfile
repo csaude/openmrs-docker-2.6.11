@@ -5,7 +5,7 @@ FROM ubuntu:22.04
 ENV DEBIAN_FRONTEND=noninteractive
 ENV CATALINA_HOME=/usr/local/tomcat
 ENV PATH=$CATALINA_HOME/bin:$PATH
-ENV TOMCAT_VERSION=9.0.97
+ENV TOMCAT_VERSION=9.0.124
 
 # Update and install required dependencies
 RUN apt-get update -y && \
