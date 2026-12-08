@@ -1,7 +1,7 @@
 name: refapp
 services:
   refapp-db:
-    image: hub.csaude.org.mz/sesp/mysql:8.4.2
+    image: hub.csaude.org.mz/sesp/mysql:8.4.13
     container_name: refapp-db
     stop_grace_period: 15m
     restart: unless-stopped
@@ -26,7 +26,7 @@ services:
       # Docker managed volumes ---------------------------------------------------------------------
       - refappDb:/var/lib/mysql
   refapp-tomcat:
-    image: hub.csaude.org.mz/sesp/tomcat:9.0.97
+    image: hub.csaude.org.mz/sesp/tomcat:9.0.124
     container_name: refapp-tomcat
     stop_grace_period: 30m
     restart: unless-stopped
